@@ -1,0 +1,64 @@
+{
+  "test_loss": 1.7190415161132813,
+  "top1_acc": 0.4852,
+  "top5_acc": 0.8498,
+  "macro_precision": 0.47259677008457307,
+  "macro_recall": 0.4852,
+  "macro_f1": 0.4697207714537144,
+  "calorie_mae_top1_kcal": 90.30232,
+  "calorie_mae_expected_kcal": 98.95559647746262,
+  "calorie_mape_top1": 0.3357031892849648,
+  "most_confused": [
+    [
+      "chicken_curry",
+      "hot_and_sour_soup",
+      52
+    ],
+    [
+      "scallops",
+      "grilled_salmon",
+      48
+    ],
+    [
+      "pizza",
+      "spaghetti_bolognese",
+      47
+    ],
+    [
+      "samosa",
+      "onion_rings",
+      39
+    ],
+    [
+      "macaroni_and_cheese",
+      "onion_rings",
+      37
+    ],
+    [
+      "pancakes",
+      "cannoli",
+      32
+    ],
+    [
+      "bread_pudding",
+      "cannoli",
+      31
+    ],
+    [
+      "filet_mignon",
+      "scallops",
+      30
+    ],
+    [
+      "scallops",
+      "filet_mignon",
+      29
+    ],
+    [
+      "bread_pudding",
+      "peking_duck",
+      28
+    ]
+  ],
+  "n_test_images": 5000
+}

@@ -1,0 +1,64 @@
+{
+  "test_loss": 0.8843017316521519,
+  "top1_acc": 0.7886062040402333,
+  "top5_acc": 0.9411714986053588,
+  "macro_precision": 0.7904316678889328,
+  "macro_recall": 0.7969628501738852,
+  "macro_f1": 0.7911260616787674,
+  "calorie_mae_top1_kcal": 29.776764432423295,
+  "calorie_mae_expected_kcal": 44.927319438150434,
+  "calorie_mape_top1": 0.09641109841448478,
+  "most_confused": [
+    [
+      "beef_tartare",
+      "tuna_tartare",
+      16
+    ],
+    [
+      "chocolate_cake",
+      "chocolate_mousse",
+      14
+    ],
+    [
+      "steak",
+      "filet_mignon",
+      14
+    ],
+    [
+      "tuna_tartare",
+      "beef_tartare",
+      13
+    ],
+    [
+      "poutine",
+      "french_fries",
+      11
+    ],
+    [
+      "filet_mignon",
+      "steak",
+      11
+    ],
+    [
+      "pork_chop",
+      "grilled_salmon",
+      10
+    ],
+    [
+      "club_sandwich",
+      "grilled_cheese_sandwich",
+      10
+    ],
+    [
+      "ice_cream",
+      "frozen_yogurt",
+      10
+    ],
+    [
+      "prime_rib",
+      "steak",
+      10
+    ]
+  ],
+  "n_test_images": 11831
+}

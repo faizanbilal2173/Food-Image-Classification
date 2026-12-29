@@ -1,0 +1,64 @@
+{
+  "test_loss": 0.39950966643860913,
+  "top1_acc": 0.9206098843322819,
+  "top5_acc": 0.9837013669821241,
+  "macro_precision": 0.9163519532620513,
+  "macro_recall": 0.9125930190870232,
+  "macro_f1": 0.912894643751951,
+  "calorie_mae_top1_kcal": 13.02260778128286,
+  "calorie_mae_expected_kcal": 29.60128559060917,
+  "calorie_mape_top1": 0.054501804546148495,
+  "most_confused": [
+    [
+      "naan",
+      "chapati",
+      5
+    ],
+    [
+      "kofta",
+      "pakora",
+      5
+    ],
+    [
+      "dabeli",
+      "vada_pav",
+      4
+    ],
+    [
+      "samosa",
+      "kathi_roll",
+      3
+    ],
+    [
+      "biryani",
+      "fried_rice",
+      3
+    ],
+    [
+      "dal",
+      "paneer_curry",
+      3
+    ],
+    [
+      "biryani",
+      "pakora",
+      2
+    ],
+    [
+      "chapati",
+      "chole_bhature",
+      2
+    ],
+    [
+      "pakora",
+      "jalebi",
+      2
+    ],
+    [
+      "kulfi",
+      "pani_puri",
+      2
+    ]
+  ],
+  "n_test_images": 1902
+}

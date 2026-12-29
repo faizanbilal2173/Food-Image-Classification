@@ -1,0 +1,64 @@
+{
+  "test_loss": 0.8665412524329273,
+  "top1_acc": 0.7921088668264293,
+  "top5_acc": 0.9434269085929476,
+  "macro_precision": 0.7924780512795162,
+  "macro_recall": 0.7946971933050625,
+  "macro_f1": 0.7913843876246541,
+  "calorie_mae_top1_kcal": 28.88869821978775,
+  "calorie_mae_expected_kcal": 44.87018564532737,
+  "calorie_mape_top1": 0.09330707978257535,
+  "most_confused": [
+    [
+      "steak",
+      "filet_mignon",
+      14
+    ],
+    [
+      "steak",
+      "pork_chop",
+      11
+    ],
+    [
+      "pulled_pork_sandwich",
+      "hamburger",
+      11
+    ],
+    [
+      "club_sandwich",
+      "grilled_cheese_sandwich",
+      11
+    ],
+    [
+      "apple_pie",
+      "bread_pudding",
+      10
+    ],
+    [
+      "gnocchi",
+      "ravioli",
+      10
+    ],
+    [
+      "filet_mignon",
+      "steak",
+      10
+    ],
+    [
+      "naan",
+      "chapati",
+      9
+    ],
+    [
+      "bread_pudding",
+      "apple_pie",
+      8
+    ],
+    [
+      "beef_tartare",
+      "tuna_tartare",
+      8
+    ]
+  ],
+  "n_test_images": 11684
+}

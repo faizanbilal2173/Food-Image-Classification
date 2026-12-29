@@ -1,0 +1,907 @@
+{
+ "model": "effnet_pk",
+ "precision": "float32",
+ "img_size": 224,
+ "resize": 255,
+ "mean": [
+  0.485,
+  0.456,
+  0.406
+ ],
+ "std": [
+  0.229,
+  0.224,
+  0.225
+ ],
+ "classes": [
+  {
+   "food": "apple_pie",
+   "label": "Apple Pie",
+   "kcal_per_100g": 237.0,
+   "serving_g": 125.0,
+   "serving_desc": "1 slice"
+  },
+  {
+   "food": "baby_back_ribs",
+   "label": "Baby Back Ribs",
+   "kcal_per_100g": 290.0,
+   "serving_g": 250.0,
+   "serving_desc": "1/2 rack"
+  },
+  {
+   "food": "baklava",
+   "label": "Baklava",
+   "kcal_per_100g": 428.0,
+   "serving_g": 60.0,
+   "serving_desc": "2 pieces"
+  },
+  {
+   "food": "beef_carpaccio",
+   "label": "Beef Carpaccio",
+   "kcal_per_100g": 150.0,
+   "serving_g": 100.0,
+   "serving_desc": "1 plate"
+  },
+  {
+   "food": "beef_tartare",
+   "label": "Beef Tartare",
+   "kcal_per_100g": 200.0,
+   "serving_g": 150.0,
+   "serving_desc": "1 portion"
+  },
+  {
+   "food": "beet_salad",
+   "label": "Beet Salad",
+   "kcal_per_100g": 80.0,
+   "serving_g": 200.0,
+   "serving_desc": "1 bowl"
+  },
+  {
+   "food": "beignets",
+   "label": "Beignets",
+   "kcal_per_100g": 410.0,
+   "serving_g": 100.0,
+   "serving_desc": "3 pieces"
+  },
+  {
+   "food": "bibimbap",
+   "label": "Bibimbap",
+   "kcal_per_100g": 130.0,
+   "serving_g": 450.0,
+   "serving_desc": "1 bowl"
+  },
+  {
+   "food": "biryani",
+   "label": "Biryani",
+   "kcal_per_100g": 170.0,
+   "serving_g": 350.0,
+   "serving_desc": "1 plate"
+  },
+  {
+   "food": "bread_pudding",
+   "label": "Bread Pudding",
+   "kcal_per_100g": 210.0,
+   "serving_g": 150.0,
+   "serving_desc": "1 serving"
+  },
+  {
+   "food": "breakfast_burrito",
+   "label": "Breakfast Burrito",
+   "kcal_per_100g": 210.0,
+   "serving_g": 250.0,
+   "serving_desc": "1 burrito"
+  },
+  {
+   "food": "bruschetta",
+   "label": "Bruschetta",
+   "kcal_per_100g": 200.0,
+   "serving_g": 100.0,
+   "serving_desc": "3 pieces"
+  },
+  {
+   "food": "butter_chicken",
+   "label": "Butter Chicken",
+   "kcal_per_100g": 180.0,
+   "serving_g": 300.0,
+   "serving_desc": "1 bowl"
+  },
+  {
+   "food": "caesar_salad",
+   "label": "Caesar Salad",
+   "kcal_per_100g": 150.0,
+   "serving_g": 200.0,
+   "serving_desc": "1 bowl"
+  },
+  {
+   "food": "cannoli",
+   "label": "Cannoli",
+   "kcal_per_100g": 360.0,
+   "serving_g": 80.0,
+   "serving_desc": "1 piece"
+  },
+  {
+   "food": "caprese_salad",
+   "label": "Caprese Salad",
+   "kcal_per_100g": 160.0,
+   "serving_g": 200.0,
+   "serving_desc": "1 plate"
+  },
+  {
+   "food": "carrot_cake",
+   "label": "Carrot Cake",
+   "kcal_per_100g": 415.0,
+   "serving_g": 110.0,
+   "serving_desc": "1 slice"
+  },
+  {
+   "food": "ceviche",
+   "label": "Ceviche",
+   "kcal_per_100g": 90.0,
+   "serving_g": 200.0,
+   "serving_desc": "1 cup"
+  },
+  {
+   "food": "chai",
+   "label": "Chai",
+   "kcal_per_100g": 50.0,
+   "serving_g": 150.0,
+   "serving_desc": "1 cup (milk + sugar)"
+  },
+  {
+   "food": "chapati",
+   "label": "Chapati",
+   "kcal_per_100g": 300.0,
+   "serving_g": 40.0,
+   "serving_desc": "1 chapati"
+  },
+  {
+   "food": "cheese_plate",
+   "label": "Cheese Plate",
+   "kcal_per_100g": 380.0,
+   "serving_g": 100.0,
+   "serving_desc": "1 small plate"
+  },
+  {
+   "food": "cheesecake",
+   "label": "Cheesecake",
+   "kcal_per_100g": 321.0,
+   "serving_g": 125.0,
+   "serving_desc": "1 slice"
+  },
+  {
+   "food": "chicken_curry",
+   "label": "Chicken Curry",
+   "kcal_per_100g": 150.0,
+   "serving_g": 300.0,
+   "serving_desc": "1 bowl"
+  },
+  {
+   "food": "chicken_quesadilla",
+   "label": "Chicken Quesadilla",
+   "kcal_per_100g": 260.0,
+   "serving_g": 180.0,
+   "serving_desc": "1 quesadilla"
+  },
+  {
+   "food": "chicken_tikka",
+   "label": "Chicken Tikka",
+   "kcal_per_100g": 165.0,
+   "serving_g": 200.0,
+   "serving_desc": "4 pieces / 1 leg"
+  },
+  {
+   "food": "chicken_wings",
+   "label": "Chicken Wings",
+   "kcal_per_100g": 290.0,
+   "serving_g": 200.0,
+   "serving_desc": "6 wings"
+  },
+  {
+   "food": "chocolate_cake",
+   "label": "Chocolate Cake",
+   "kcal_per_100g": 371.0,
+   "serving_g": 110.0,
+   "serving_desc": "1 slice"
+  },
+  {
+   "food": "chocolate_mousse",
+   "label": "Chocolate Mousse",
+   "kcal_per_100g": 225.0,
+   "serving_g": 120.0,
+   "serving_desc": "1 cup"
+  },
+  {
+   "food": "chole_bhature",
+   "label": "Chole Bhature",
+   "kcal_per_100g": 200.0,
+   "serving_g": 300.0,
+   "serving_desc": "2 bhature + chole"
+  },
+  {
+   "food": "churros",
+   "label": "Churros",
+   "kcal_per_100g": 450.0,
+   "serving_g": 80.0,
+   "serving_desc": "2 churros"
+  },
+  {
+   "food": "clam_chowder",
+   "label": "Clam Chowder",
+   "kcal_per_100g": 90.0,
+   "serving_g": 300.0,
+   "serving_desc": "1 bowl"
+  },
+  {
+   "food": "club_sandwich",
+   "label": "Club Sandwich",
+   "kcal_per_100g": 230.0,
+   "serving_g": 250.0,
+   "serving_desc": "1 sandwich"
+  },
+  {
+   "food": "crab_cakes",
+   "label": "Crab Cakes",
+   "kcal_per_100g": 200.0,
+   "serving_g": 140.0,
+   "serving_desc": "2 cakes"
+  },
+  {
+   "food": "creme_brulee",
+   "label": "Creme Brulee",
+   "kcal_per_100g": 270.0,
+   "serving_g": 120.0,
+   "serving_desc": "1 ramekin"
+  },
+  {
+   "food": "croque_madame",
+   "label": "Croque Madame",
+   "kcal_per_100g": 250.0,
+   "serving_g": 250.0,
+   "serving_desc": "1 sandwich"
+  },
+  {
+   "food": "cup_cakes",
+   "label": "Cup Cakes",
+   "kcal_per_100g": 370.0,
+   "serving_g": 70.0,
+   "serving_desc": "1 cupcake"
+  },
+  {
+   "food": "dabeli",
+   "label": "Dabeli",
+   "kcal_per_100g": 230.0,
+   "serving_g": 120.0,
+   "serving_desc": "1 dabeli"
+  },
+  {
+   "food": "dal",
+   "label": "Dal",
+   "kcal_per_100g": 120.0,
+   "serving_g": 250.0,
+   "serving_desc": "1 bowl"
+  },
+  {
+   "food": "deviled_eggs",
+   "label": "Deviled Eggs",
+   "kcal_per_100g": 200.0,
+   "serving_g": 90.0,
+   "serving_desc": "3 halves"
+  },
+  {
+   "food": "dhokla",
+   "label": "Dhokla",
+   "kcal_per_100g": 160.0,
+   "serving_g": 100.0,
+   "serving_desc": "4 pieces"
+  },
+  {
+   "food": "donuts",
+   "label": "Donuts",
+   "kcal_per_100g": 420.0,
+   "serving_g": 70.0,
+   "serving_desc": "1 donut"
+  },
+  {
+   "food": "dosa",
+   "label": "Dosa",
+   "kcal_per_100g": 165.0,
+   "serving_g": 200.0,
+   "serving_desc": "1 masala dosa"
+  },
+  {
+   "food": "dumplings",
+   "label": "Dumplings",
+   "kcal_per_100g": 220.0,
+   "serving_g": 150.0,
+   "serving_desc": "6 pieces"
+  },
+  {
+   "food": "edamame",
+   "label": "Edamame",
+   "kcal_per_100g": 121.0,
+   "serving_g": 155.0,
+   "serving_desc": "1 cup"
+  },
+  {
+   "food": "eggs_benedict",
+   "label": "Eggs Benedict",
+   "kcal_per_100g": 230.0,
+   "serving_g": 250.0,
+   "serving_desc": "2 halves"
+  },
+  {
+   "food": "escargots",
+   "label": "Escargots",
+   "kcal_per_100g": 190.0,
+   "serving_g": 100.0,
+   "serving_desc": "6 snails"
+  },
+  {
+   "food": "falafel",
+   "label": "Falafel",
+   "kcal_per_100g": 333.0,
+   "serving_g": 100.0,
+   "serving_desc": "5 pieces"
+  },
+  {
+   "food": "filet_mignon",
+   "label": "Filet Mignon",
+   "kcal_per_100g": 270.0,
+   "serving_g": 200.0,
+   "serving_desc": "1 steak"
+  },
+  {
+   "food": "fish_and_chips",
+   "label": "Fish And Chips",
+   "kcal_per_100g": 230.0,
+   "serving_g": 350.0,
+   "serving_desc": "1 plate"
+  },
+  {
+   "food": "foie_gras",
+   "label": "Foie Gras",
+   "kcal_per_100g": 460.0,
+   "serving_g": 60.0,
+   "serving_desc": "1 slice"
+  },
+  {
+   "food": "french_fries",
+   "label": "French Fries",
+   "kcal_per_100g": 312.0,
+   "serving_g": 120.0,
+   "serving_desc": "1 medium portion"
+  },
+  {
+   "food": "french_onion_soup",
+   "label": "French Onion Soup",
+   "kcal_per_100g": 95.0,
+   "serving_g": 350.0,
+   "serving_desc": "1 bowl"
+  },
+  {
+   "food": "french_toast",
+   "label": "French Toast",
+   "kcal_per_100g": 230.0,
+   "serving_g": 150.0,
+   "serving_desc": "2 slices"
+  },
+  {
+   "food": "fried_calamari",
+   "label": "Fried Calamari",
+   "kcal_per_100g": 230.0,
+   "serving_g": 150.0,
+   "serving_desc": "1 plate"
+  },
+  {
+   "food": "fried_rice",
+   "label": "Fried Rice",
+   "kcal_per_100g": 165.0,
+   "serving_g": 300.0,
+   "serving_desc": "1 plate"
+  },
+  {
+   "food": "frozen_yogurt",
+   "label": "Frozen Yogurt",
+   "kcal_per_100g": 160.0,
+   "serving_g": 150.0,
+   "serving_desc": "1 cup"
+  },
+  {
+   "food": "garlic_bread",
+   "label": "Garlic Bread",
+   "kcal_per_100g": 350.0,
+   "serving_g": 80.0,
+   "serving_desc": "2 slices"
+  },
+  {
+   "food": "gnocchi",
+   "label": "Gnocchi",
+   "kcal_per_100g": 180.0,
+   "serving_g": 250.0,
+   "serving_desc": "1 plate"
+  },
+  {
+   "food": "greek_salad",
+   "label": "Greek Salad",
+   "kcal_per_100g": 110.0,
+   "serving_g": 250.0,
+   "serving_desc": "1 bowl"
+  },
+  {
+   "food": "grilled_cheese_sandwich",
+   "label": "Grilled Cheese Sandwich",
+   "kcal_per_100g": 330.0,
+   "serving_g": 130.0,
+   "serving_desc": "1 sandwich"
+  },
+  {
+   "food": "grilled_salmon",
+   "label": "Grilled Salmon",
+   "kcal_per_100g": 206.0,
+   "serving_g": 170.0,
+   "serving_desc": "1 fillet"
+  },
+  {
+   "food": "guacamole",
+   "label": "Guacamole",
+   "kcal_per_100g": 160.0,
+   "serving_g": 100.0,
+   "serving_desc": "1/2 cup"
+  },
+  {
+   "food": "gyoza",
+   "label": "Gyoza",
+   "kcal_per_100g": 210.0,
+   "serving_g": 150.0,
+   "serving_desc": "6 pieces"
+  },
+  {
+   "food": "haleem",
+   "label": "Haleem",
+   "kcal_per_100g": 140.0,
+   "serving_g": 300.0,
+   "serving_desc": "1 bowl"
+  },
+  {
+   "food": "hamburger",
+   "label": "Hamburger",
+   "kcal_per_100g": 250.0,
+   "serving_g": 220.0,
+   "serving_desc": "1 burger"
+  },
+  {
+   "food": "hot_and_sour_soup",
+   "label": "Hot And Sour Soup",
+   "kcal_per_100g": 40.0,
+   "serving_g": 350.0,
+   "serving_desc": "1 bowl"
+  },
+  {
+   "food": "hot_dog",
+   "label": "Hot Dog",
+   "kcal_per_100g": 290.0,
+   "serving_g": 100.0,
+   "serving_desc": "1 hot dog"
+  },
+  {
+   "food": "huevos_rancheros",
+   "label": "Huevos Rancheros",
+   "kcal_per_100g": 150.0,
+   "serving_g": 350.0,
+   "serving_desc": "1 plate"
+  },
+  {
+   "food": "hummus",
+   "label": "Hummus",
+   "kcal_per_100g": 166.0,
+   "serving_g": 100.0,
+   "serving_desc": "1/2 cup"
+  },
+  {
+   "food": "ice_cream",
+   "label": "Ice Cream",
+   "kcal_per_100g": 207.0,
+   "serving_g": 130.0,
+   "serving_desc": "2 scoops"
+  },
+  {
+   "food": "idli",
+   "label": "Idli",
+   "kcal_per_100g": 130.0,
+   "serving_g": 120.0,
+   "serving_desc": "3 idli"
+  },
+  {
+   "food": "jalebi",
+   "label": "Jalebi",
+   "kcal_per_100g": 380.0,
+   "serving_g": 80.0,
+   "serving_desc": "4 pieces"
+  },
+  {
+   "food": "karahi",
+   "label": "Karahi",
+   "kcal_per_100g": 190.0,
+   "serving_g": 300.0,
+   "serving_desc": "1 portion"
+  },
+  {
+   "food": "kathi_roll",
+   "label": "Kathi Roll",
+   "kcal_per_100g": 230.0,
+   "serving_g": 200.0,
+   "serving_desc": "1 roll"
+  },
+  {
+   "food": "kofta",
+   "label": "Kofta",
+   "kcal_per_100g": 200.0,
+   "serving_g": 250.0,
+   "serving_desc": "1 bowl"
+  },
+  {
+   "food": "kulfi",
+   "label": "Kulfi",
+   "kcal_per_100g": 230.0,
+   "serving_g": 70.0,
+   "serving_desc": "1 kulfi"
+  },
+  {
+   "food": "lasagna",
+   "label": "Lasagna",
+   "kcal_per_100g": 160.0,
+   "serving_g": 300.0,
+   "serving_desc": "1 piece"
+  },
+  {
+   "food": "lobster_bisque",
+   "label": "Lobster Bisque",
+   "kcal_per_100g": 100.0,
+   "serving_g": 300.0,
+   "serving_desc": "1 bowl"
+  },
+  {
+   "food": "lobster_roll_sandwich",
+   "label": "Lobster Roll Sandwich",
+   "kcal_per_100g": 230.0,
+   "serving_g": 200.0,
+   "serving_desc": "1 roll"
+  },
+  {
+   "food": "macaroni_and_cheese",
+   "label": "Macaroni And Cheese",
+   "kcal_per_100g": 165.0,
+   "serving_g": 250.0,
+   "serving_desc": "1 bowl"
+  },
+  {
+   "food": "macarons",
+   "label": "Macarons",
+   "kcal_per_100g": 400.0,
+   "serving_g": 50.0,
+   "serving_desc": "3 macarons"
+  },
+  {
+   "food": "miso_soup",
+   "label": "Miso Soup",
+   "kcal_per_100g": 30.0,
+   "serving_g": 250.0,
+   "serving_desc": "1 bowl"
+  },
+  {
+   "food": "momos",
+   "label": "Momos",
+   "kcal_per_100g": 160.0,
+   "serving_g": 150.0,
+   "serving_desc": "6 pieces"
+  },
+  {
+   "food": "mussels",
+   "label": "Mussels",
+   "kcal_per_100g": 140.0,
+   "serving_g": 300.0,
+   "serving_desc": "1 bowl"
+  },
+  {
+   "food": "naan",
+   "label": "Naan",
+   "kcal_per_100g": 300.0,
+   "serving_g": 90.0,
+   "serving_desc": "1 naan"
+  },
+  {
+   "food": "nachos",
+   "label": "Nachos",
+   "kcal_per_100g": 300.0,
+   "serving_g": 200.0,
+   "serving_desc": "1 plate"
+  },
+  {
+   "food": "nihari",
+   "label": "Nihari",
+   "kcal_per_100g": 150.0,
+   "serving_g": 350.0,
+   "serving_desc": "1 bowl"
+  },
+  {
+   "food": "omelette",
+   "label": "Omelette",
+   "kcal_per_100g": 155.0,
+   "serving_g": 150.0,
+   "serving_desc": "2-egg omelette"
+  },
+  {
+   "food": "onion_rings",
+   "label": "Onion Rings",
+   "kcal_per_100g": 410.0,
+   "serving_g": 120.0,
+   "serving_desc": "1 portion"
+  },
+  {
+   "food": "oysters",
+   "label": "Oysters",
+   "kcal_per_100g": 70.0,
+   "serving_g": 150.0,
+   "serving_desc": "6 oysters"
+  },
+  {
+   "food": "pad_thai",
+   "label": "Pad Thai",
+   "kcal_per_100g": 170.0,
+   "serving_g": 350.0,
+   "serving_desc": "1 plate"
+  },
+  {
+   "food": "paella",
+   "label": "Paella",
+   "kcal_per_100g": 160.0,
+   "serving_g": 350.0,
+   "serving_desc": "1 plate"
+  },
+  {
+   "food": "pakora",
+   "label": "Pakora",
+   "kcal_per_100g": 300.0,
+   "serving_g": 100.0,
+   "serving_desc": "6 pieces"
+  },
+  {
+   "food": "pancakes",
+   "label": "Pancakes",
+   "kcal_per_100g": 227.0,
+   "serving_g": 150.0,
+   "serving_desc": "3 pancakes"
+  },
+  {
+   "food": "paneer_curry",
+   "label": "Paneer Curry",
+   "kcal_per_100g": 200.0,
+   "serving_g": 250.0,
+   "serving_desc": "1 bowl"
+  },
+  {
+   "food": "pani_puri",
+   "label": "Pani Puri",
+   "kcal_per_100g": 200.0,
+   "serving_g": 120.0,
+   "serving_desc": "6 puris"
+  },
+  {
+   "food": "panna_cotta",
+   "label": "Panna Cotta",
+   "kcal_per_100g": 230.0,
+   "serving_g": 130.0,
+   "serving_desc": "1 cup"
+  },
+  {
+   "food": "paratha",
+   "label": "Paratha",
+   "kcal_per_100g": 330.0,
+   "serving_g": 90.0,
+   "serving_desc": "1 paratha"
+  },
+  {
+   "food": "pav_bhaji",
+   "label": "Pav Bhaji",
+   "kcal_per_100g": 160.0,
+   "serving_g": 350.0,
+   "serving_desc": "2 pav + bhaji"
+  },
+  {
+   "food": "peking_duck",
+   "label": "Peking Duck",
+   "kcal_per_100g": 340.0,
+   "serving_g": 200.0,
+   "serving_desc": "1 portion"
+  },
+  {
+   "food": "pho",
+   "label": "Pho",
+   "kcal_per_100g": 60.0,
+   "serving_g": 600.0,
+   "serving_desc": "1 bowl"
+  },
+  {
+   "food": "pizza",
+   "label": "Pizza",
+   "kcal_per_100g": 266.0,
+   "serving_g": 200.0,
+   "serving_desc": "2 slices"
+  },
+  {
+   "food": "pork_chop",
+   "label": "Pork Chop",
+   "kcal_per_100g": 230.0,
+   "serving_g": 200.0,
+   "serving_desc": "1 chop"
+  },
+  {
+   "food": "poutine",
+   "label": "Poutine",
+   "kcal_per_100g": 230.0,
+   "serving_g": 350.0,
+   "serving_desc": "1 portion"
+  },
+  {
+   "food": "prime_rib",
+   "label": "Prime Rib",
+   "kcal_per_100g": 340.0,
+   "serving_g": 250.0,
+   "serving_desc": "1 cut"
+  },
+  {
+   "food": "pulled_pork_sandwich",
+   "label": "Pulled Pork Sandwich",
+   "kcal_per_100g": 240.0,
+   "serving_g": 250.0,
+   "serving_desc": "1 sandwich"
+  },
+  {
+   "food": "ramen",
+   "label": "Ramen",
+   "kcal_per_100g": 90.0,
+   "serving_g": 600.0,
+   "serving_desc": "1 bowl"
+  },
+  {
+   "food": "ravioli",
+   "label": "Ravioli",
+   "kcal_per_100g": 180.0,
+   "serving_g": 250.0,
+   "serving_desc": "1 plate"
+  },
+  {
+   "food": "red_velvet_cake",
+   "label": "Red Velvet Cake",
+   "kcal_per_100g": 370.0,
+   "serving_g": 110.0,
+   "serving_desc": "1 slice"
+  },
+  {
+   "food": "risotto",
+   "label": "Risotto",
+   "kcal_per_100g": 170.0,
+   "serving_g": 300.0,
+   "serving_desc": "1 plate"
+  },
+  {
+   "food": "samosa",
+   "label": "Samosa",
+   "kcal_per_100g": 260.0,
+   "serving_g": 100.0,
+   "serving_desc": "1 large samosa"
+  },
+  {
+   "food": "sashimi",
+   "label": "Sashimi",
+   "kcal_per_100g": 130.0,
+   "serving_g": 150.0,
+   "serving_desc": "8 slices"
+  },
+  {
+   "food": "scallops",
+   "label": "Scallops",
+   "kcal_per_100g": 140.0,
+   "serving_g": 150.0,
+   "serving_desc": "5 scallops"
+  },
+  {
+   "food": "seaweed_salad",
+   "label": "Seaweed Salad",
+   "kcal_per_100g": 70.0,
+   "serving_g": 100.0,
+   "serving_desc": "1 small bowl"
+  },
+  {
+   "food": "shrimp_and_grits",
+   "label": "Shrimp And Grits",
+   "kcal_per_100g": 150.0,
+   "serving_g": 350.0,
+   "serving_desc": "1 bowl"
+  },
+  {
+   "food": "spaghetti_bolognese",
+   "label": "Spaghetti Bolognese",
+   "kcal_per_100g": 150.0,
+   "serving_g": 350.0,
+   "serving_desc": "1 plate"
+  },
+  {
+   "food": "spaghetti_carbonara",
+   "label": "Spaghetti Carbonara",
+   "kcal_per_100g": 210.0,
+   "serving_g": 300.0,
+   "serving_desc": "1 plate"
+  },
+  {
+   "food": "spring_rolls",
+   "label": "Spring Rolls",
+   "kcal_per_100g": 200.0,
+   "serving_g": 120.0,
+   "serving_desc": "2 rolls"
+  },
+  {
+   "food": "steak",
+   "label": "Steak",
+   "kcal_per_100g": 270.0,
+   "serving_g": 225.0,
+   "serving_desc": "1 steak"
+  },
+  {
+   "food": "strawberry_shortcake",
+   "label": "Strawberry Shortcake",
+   "kcal_per_100g": 270.0,
+   "serving_g": 150.0,
+   "serving_desc": "1 slice"
+  },
+  {
+   "food": "sushi",
+   "label": "Sushi",
+   "kcal_per_100g": 145.0,
+   "serving_g": 200.0,
+   "serving_desc": "8 pieces"
+  },
+  {
+   "food": "tacos",
+   "label": "Tacos",
+   "kcal_per_100g": 220.0,
+   "serving_g": 200.0,
+   "serving_desc": "2 tacos"
+  },
+  {
+   "food": "takoyaki",
+   "label": "Takoyaki",
+   "kcal_per_100g": 180.0,
+   "serving_g": 150.0,
+   "serving_desc": "6 balls"
+  },
+  {
+   "food": "tiramisu",
+   "label": "Tiramisu",
+   "kcal_per_100g": 280.0,
+   "serving_g": 130.0,
+   "serving_desc": "1 slice"
+  },
+  {
+   "food": "tuna_tartare",
+   "label": "Tuna Tartare",
+   "kcal_per_100g": 140.0,
+   "serving_g": 150.0,
+   "serving_desc": "1 portion"
+  },
+  {
+   "food": "vada_pav",
+   "label": "Vada Pav",
+   "kcal_per_100g": 260.0,
+   "serving_g": 130.0,
+   "serving_desc": "1 vada pav"
+  },
+  {
+   "food": "waffles",
+   "label": "Waffles",
+   "kcal_per_100g": 290.0,
+   "serving_g": 120.0,
+   "serving_desc": "2 waffles"
+  }
+ ]
+}

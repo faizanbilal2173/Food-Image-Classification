@@ -1,0 +1,8 @@
+{
+  "arch": "efficientnet_b0",
+  "best_val_acc": 0.7568196939454425,
+  "test_acc": 0.7921088668264293,
+  "test_top5": 0.9434269085929476,
+  "num_classes": 121,
+  "params_M": 4.16
+}

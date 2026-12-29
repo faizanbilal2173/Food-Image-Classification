@@ -1,0 +1,8 @@
+{
+  "arch": "scratch",
+  "best_val_acc": 0.45625,
+  "test_acc": 0.4852,
+  "test_top5": 0.8498,
+  "num_classes": 20,
+  "params_M": 4.85
+}

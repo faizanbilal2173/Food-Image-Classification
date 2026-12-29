@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.gradio/
+
+# Large or private local files
+.claude/
+.DS_Store
+release/
+*.pt
+
+# Datasets: downloaded by the scripts, photos keep their own licences
+data/*
+!data/custom/
+data/custom/*
+!data/custom/ATTRIBUTION.csv
+
+# Training runs: keep the small results, not the checkpoints or exports
+runs/smoke/
+runs/mobile_export/
+runs/mobile_export_test/
+runs/logs/
+
+# Flutter build output
+mobile/build/
+mobile/ios/Pods/
+mobile/.dart_tool/

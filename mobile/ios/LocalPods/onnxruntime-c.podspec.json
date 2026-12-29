@@ -1,0 +1,35 @@
+{
+  "name": "onnxruntime-c",
+  "version": "1.28.0",
+  "authors": {
+    "ONNX Runtime": "onnxruntime@microsoft.com"
+  },
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "homepage": "https://github.com/microsoft/onnxruntime",
+  "source": {
+    "http": "https://github.com/masicai/onnxruntime-swift-package-manager/releases/download/1.28.0/onnxruntime-libs-1.28.0.zip",
+    "sha256": "7e031979787f2da0f3ff45d18431db93c4443033020b210413b287a855870c3c"
+  },
+  "summary": "ONNX Runtime C/C++ Pod (local override: same 1.28.0 binary, fetched from GitHub because download.onnxruntime.ai no longer serves it)",
+  "platforms": {
+    "ios": "16.0"
+  },
+  "vendored_frameworks": "onnxruntime.xcframework",
+  "static_framework": true,
+  "weak_frameworks": [
+    "CoreML"
+  ],
+  "source_files": "Headers/*.h",
+  "preserve_paths": [
+    "LICENSE"
+  ],
+  "description": "A pod for the ONNX Runtime C/C++ library.",
+  "libraries": "c++",
+  "pod_target_xcconfig": {
+    "OTHER_CPLUSPLUSFLAGS": "-fvisibility=hidden -fvisibility-inlines-hidden"
+  },
+  "prepare_command": "mkdir -p Headers && cp onnxruntime.xcframework/ios-arm64/Headers/onnxruntime/*.h Headers/ && for d in onnxruntime.xcframework/*/; do mv \"$d\"libonnxruntime-*.a \"$d\"libonnxruntime.a; done && plutil -convert xml1 onnxruntime.xcframework/Info.plist && sed -i '' -E 's/libonnxruntime-(ios|sim|macos)\\.a/libonnxruntime.a/' onnxruntime.xcframework/Info.plist"
+}

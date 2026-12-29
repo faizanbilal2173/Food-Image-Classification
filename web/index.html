@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Food Calorie Estimator</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Food Calorie Estimator</h1>
+    <p class="sub">Take or upload a photo of a dish. A CNN identifies it and estimates the calories.</p>
+  </header>
+
+  <main>
+    <section class="card" id="input-card">
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-tab="upload" role="tab">Upload photo</button>
+        <button class="tab" data-tab="camera" role="tab">Use camera</button>
+      </div>
+
+      <div class="pane" id="pane-upload">
+        <label class="drop" id="drop">
+          <input type="file" id="file" accept="image/*" hidden />
+          <span class="drop-title">Drop an image here or click to choose</span>
+          <span class="drop-hint">JPG or PNG · max 15 MB · you can also paste an image</span>
+        </label>
+        <label class="btn secondary mobile-only">
+          <input type="file" id="file-capture" accept="image/*" capture="environment" hidden />
+          Open phone camera
+        </label>
+      </div>
+
+      <div class="pane hidden" id="pane-camera">
+        <div class="video-wrap">
+          <video id="video" autoplay playsinline muted></video>
+          <p class="cam-msg" id="cam-msg">Starting camera…</p>
+        </div>
+        <div class="row">
+          <button class="btn" id="snap">Capture</button>
+          <button class="btn secondary" id="flip" title="Switch front/back camera">Switch camera</button>
+        </div>
+      </div>
+
+      <div class="preview hidden" id="preview-wrap">
+        <img id="preview" alt="Selected food photo" />
+        <button class="link" id="clear">Choose another photo</button>
+      </div>
+
+      <div class="controls">
+        <label for="portion">Portion: <strong id="portion-val">1.0×</strong> typical serving</label>
+        <input type="range" id="portion" min="0.25" max="3" step="0.25" value="1" />
+        <label for="model" class="model-label">Model</label>
+        <select id="model"></select>
+      </div>
+
+      <button class="btn primary wide" id="analyze" disabled>Estimate calories</button>
+    </section>
+
+    <section class="card hidden" id="result-card" aria-live="polite">
+      <div class="result-head">
+        <div>
+          <p class="eyebrow">Detected dish</p>
+          <h2 id="r-label">—</h2>
+          <p class="muted" id="r-serving"></p>
+        </div>
+        <div class="kcal">
+          <span id="r-kcal">—</span>
+          <small>kcal</small>
+        </div>
+      </div>
+
+      <div class="conf">
+        <div class="conf-bar"><div id="r-conf-bar"></div></div>
+        <span id="r-conf"></span>
+      </div>
+      <p class="warn hidden" id="r-warn">Low confidence: the dish may not be one of the classes this model knows. Check the alternatives below.</p>
+
+      <h3>Top predictions</h3>
+      <ul class="topk" id="r-topk"></ul>
+
+      <p class="muted small" id="r-extra"></p>
+      <p class="muted small">Calories are approximate reference values for a typical serving. Real values depend on recipe, oil and portion size.</p>
+    </section>
+
+    <p class="error hidden" id="error"></p>
+  </main>
+
+  <canvas id="canvas" hidden></canvas>
+  <script src="/static/app.js"></script>
+</body>
+</html>
